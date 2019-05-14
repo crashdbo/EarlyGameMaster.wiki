@@ -18,3 +18,5 @@ Early Game Master is a mod I created for early game help. It includes new blocks
 ### Biome
 * Dark Carbon Biome
 ### Structures
+* Ore Meteor
+* Small House

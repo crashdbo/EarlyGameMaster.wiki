@@ -3,7 +3,7 @@
 ### Mod Description
 Early Game Master is a mod I created for early game help. It includes new blocks, items, foods, a biome and custom structures. Below is a list of links to help you understand the mod.
 
-### Blocks
+### [Blocks](https://github.com/crashdbo/EarlyGameMaster/wiki/Blocks)
 * [Block of Carbon](https://github.com/crashdbo/EarlyGameMaster/wiki/Blocks)
 * [Carbon Ore](https://github.com/crashdbo/EarlyGameMaster/wiki/Blocks)
 

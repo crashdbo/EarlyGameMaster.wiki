@@ -1,1 +1,22 @@
-Welcome to the EarlyGameMaster wiki!
+# Welcome to the Early Game Master mod wiki!
+
+### Mod Description
+Early Game Master is a mod I created for early game help. It includes new blocks, items, foods, a biome and custom structures. Below is a list of links to help you understand the mod.
+
+### Blocks
+* Block of Carbon
+* Carbon Ore
+
+### Items
+* Carbon
+* Carbon Pickaxe
+* Carbon Shovel
+* Iron Apple
+* Enchanted Iron Apple
+* Teleport Staff
+
+### Biome
+* Dark Carbon Biome
+### Structures
+* Ore Meteor
+* Small House
